@@ -6,8 +6,18 @@ An interactive educational mini-project for exploring derivatives, gradient desc
 
 - Project 8 · MCA First Year
 - Subject: Mathematical Foundations with Python
-- Roll number range: 46–53
+- Group roll number range: 46–53
 - Category: Machine Learning and Mathematical Optimization
+
+## Student details
+
+- Name: RAJAT SONAR
+- Roll number: 150097926049
+- PDF: [Student details cover sheet](deliverables/report/Student_Details_Rajat_Sonar.pdf)
+
+## Live project
+
+[Open the deployed Gradient Descent Lab](https://maths-mini-project-f80q4d4zn-rajat-9b63.vercel.app/)
 
 ## Objectives
 
@@ -64,7 +74,7 @@ src/                         React application and styles
 deliverables/dataset/        Source CSV and data dictionary
 deliverables/python/         NumPy implementation and notebook
 deliverables/results/        Generated plots, metrics, and analysis
-deliverables/report/         Academic PDF report
+deliverables/report/         Academic report and student details PDFs
 deliverables/demo/           Demonstration script and viva answers
 ```
 
@@ -78,4 +88,4 @@ Run the application, capture screenshots of the Dashboard, Gradient Descent Simu
 
 ## Academic deliverables
 
-See `deliverables/` for the dataset, executable experiments, generated results and figures, four-page report, demo plan, and 35 viva questions. Student names and individual roll numbers are left editable in the report.
+See `deliverables/` for the dataset, executable experiments, generated results and figures, four-page report, student details cover sheet, demo plan, and 35 viva questions. Student names and individual roll numbers are left editable in the academic report.
